@@ -1,0 +1,35 @@
+{
+  "name": "opencode-branch-switcher",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for switching, listing, and deleting git branches with auto-stash and safety checks",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "git",
+    "branch",
+    "switch"
+  ],
+  "author": "carlos-rodrigo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carlos-rodrigo/branch-switch-opencode"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.0.85"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "typescript": "^5.0.0"
+  }
+}
